@@ -23,8 +23,9 @@
   <img src="screenshots/home.jpeg" width="180" />
   <img src="screenshots/department.jpeg" width="180" />
   <img src="screenshots/inbox.jpeg" width="180" />
-  <img src="screenshots/settings.jpeg" width="180" />
   <img src="screenshots/privatechat.jpeg" width="180" />
+  <img src="screenshots/settings.jpeg" width="180" />
+  
 </div>
 ---
 
