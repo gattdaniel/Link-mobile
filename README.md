@@ -20,8 +20,8 @@
 ## 📸 Aperçu
 
 | Home                           | Department                                 | Inbox                            | Settings                               |
-| ------------------------------ | ------------------------------------------ | -------------------------------- | -------------------------------------- |
-| ![Home](screenshots/home.jpeg) | ![Department](screenshots/department.jpeg) | ![Inbox](screenshots/inbox.jpeg) | ![Settings](screenshots/settings.jpeg) |
+| ------------------------------ | ------------------------------------------ | -------------------------------- | -------------------------------------- | ----------------------------------------- |
+| ![Home](screenshots/home.jpeg) | ![Department](screenshots/department.jpeg) | ![Inbox](screenshots/inbox.jpeg) | ![Settings](screenshots/settings.jpeg) | ![Settings](screenshots/privatechat.jpeg) |
 
 ---
 
