@@ -24,7 +24,8 @@
       "permissions": [
         "READ_MEDIA_IMAGES",
         "READ_EXTERNAL_STORAGE"
-      ]
+      ],
+      "package": "com.gattdaniel.Link"
     },
     "web": {
       "favicon": "./assets/favicon.png"
@@ -35,6 +36,11 @@
     "plugins": [
       "expo-web-browser",
       "expo-video"
-    ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "3f910fb4-b151-4b07-8854-98c66bc134b4"
+      }
+    }
   }
 }
